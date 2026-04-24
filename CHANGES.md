@@ -19,4 +19,4 @@ The Focus Timer actively supports productivity by encouraging users to work in s
 The new Focus Timer component was added to the Dashboard page, replacing the previous Motivation Mode component. The rest of the application functionality remains unchanged.
 
 ## Result
-The application now provides a meaningful productivity tool that directly helps users complete tasks more efficiently, improving the overall user experience.
+The application now provides a meaningful productivity tool that directly help the users complete tasks more efficiently, improving the overall user experience.
